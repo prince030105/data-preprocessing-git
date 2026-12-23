@@ -1,0 +1,16 @@
+Project: Data Preprocessing Using Python
+
+Member 1: Main Python Program
+Member 2: Project Documentation
+
+Objective:
+To clean raw data by removing unnecessary spaces
+and standardizing the dataset.
+
+Tools Used:
+1. Python
+2. Git
+3. GitHub
+
+Outcome:
+Successfully performed basic data preprocessing.
